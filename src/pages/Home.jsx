@@ -1,3 +1,4 @@
+import { Team } from "../Team";
 import React, { useLayoutEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
@@ -323,6 +324,7 @@ export function Home() {
       <EvaluationSection />
       <PricingSection />
       <FAQ />
+      <Team />
       <FinalCTA />
       <HomeChoreography root={ref} />
     </main>

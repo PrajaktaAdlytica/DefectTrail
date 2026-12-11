@@ -6,6 +6,8 @@ import { MotionSystem } from "./components/MotionSystem";
 import { Header, Footer, ConceptStrip } from "./components/Layout";
 import { DemoProvider } from "./components/Workbench";
 import { Home } from "./pages/Home";
+import { Team } from "./Team";
+import { Meta } from "./lib";
 import { ProductPage, ProductsPage } from "./pages/Products";
 import { DemoPage, ReportPage, EvaluationWorkspace } from "./pages/Demo";
 import {
@@ -33,6 +35,10 @@ function AppRoutes() {
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route
+          path="/team"
+          element={<main id="main"><Meta title="Team" /><Team standalone /></main>}
+        />
         <Route path="/products" element={<ProductsPage />} />
         <Route path="/products/:productId" element={<ProductPage />} />
         <Route path="/platform" element={<PlatformPage />} />

@@ -330,6 +330,7 @@ export function Footer() {
     [
       "Company",
       ["About", "/company"],
+      ["Team", "/team/"],
       ["Contact", "/contact"],
       ["Resources", "/resources"],
       ["Sign in", "/sign-in"],
